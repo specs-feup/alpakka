@@ -55,7 +55,7 @@ public class SmaliJoinpoint<Self extends SmaliJoinpoint<Self>> extends AJoinpoin
     }
 
     @Override
-    public boolean getEqualsImpl(Self jp) {
+    public boolean getEqualsImpl(AJoinpoint<?> jp) {
         if (!(jp instanceof AJoinpoint)) {
             return false;
         }
